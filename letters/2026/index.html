@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>写给 Hammond 的一封信 · 2026</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fbf8f1;--ink:#253449;--accent:#896035;--rule:#bc9664;--muted:#806f5c}
+:root[data-mode=dark]{--paper:#101c2b;--ink:#e3e3da;--accent:#f3c990;--rule:#b79766;--muted:#c4b9a7;color-scheme:dark}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman","Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif}
+header{height:clamp(360px,49svh,610px);position:relative;isolation:isolate;background:linear-gradient(#09182d,#2c4a70 58%,#be8b81 84%,#162c43);color:#fff8e7;text-align:center;display:grid;place-items:center}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+h1{font-size:clamp(36px,4.1vw,70px);font-weight:400;margin:0;line-height:1.4;letter-spacing:.055em;white-space:nowrap;text-shadow:0 2px 20px #00163155}
+em{font-size:1.16em;letter-spacing:-.025em}
+time{font-variant-numeric:lining-nums}
+header time{font-size:14px;letter-spacing:.24em;display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 17px;color:#ffe2b2}
+header time:before,header time:after{content:"";width:37px;height:1px;background:#efd5a680}
+header div{transform:translateY(-12%)}
+button{position:fixed;top:19px;right:23px;border-radius:50%;width:42px;height:42px;background:#0f243e99;border:1px solid #ffffff50;color:#fff1d4;cursor:pointer;display:grid;place-items:center;z-index:3;backdrop-filter:blur(8px)}
+button:hover{background:#203957}
+button svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+[data-mode=dark] .moon,html:not([data-mode=dark]) .sun{display:none}
+article{max-width:38em;width:88%;margin:0 auto;padding:clamp(46px,6vw,86px) 0 5em;font-size:clamp(18px,1.39vw,21px);line-height:2.03;letter-spacing:.018em;line-break:strict}
+p{margin:0 0 1.22em;text-wrap:pretty}
+p:first-child{font-size:1.27em;color:var(--accent);margin-bottom:1.15em}
+strong{color:var(--accent)}
+hr{margin:3.3em auto;width:8.5em;border:0;height:1px;position:relative;background:linear-gradient(90deg,transparent,var(--rule),transparent)}
+hr:after{content:"✦";color:var(--rule);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);line-height:1;background:var(--paper);padding:0 .7em;font-size:14px}
+footer{text-align:right;margin-top:3em;color:var(--muted);font-size:.83em}
+footer b{display:block;font-size:1.65em;font-style:italic;font-weight:400;color:var(--ink)}
+nav{text-align:center;margin-top:5em}
+a{color:var(--accent);font-size:15px;text-underline-offset:6px}
+#progress{position:fixed;inset:0 0 auto;height:2px;background:#d4a76d;transform-origin:left;transform:scaleX(0);z-index:4}
+@media(max-width:720px){header{height:clamp(322px,45svh,415px)}h1{font-size:7.1vw;letter-spacing:.02em}header time{font-size:12px;margin-bottom:11px}header div{transform:translateY(0)}button{top:12px;right:12px;width:38px;height:38px}article{line-height:1.94;width:87%}}
+@media print{header{height:auto;background:white;color:black}header div{transform:none}header time{color:#444}h1{font-size:26pt}body{background:white;color:black}article{font-size:12pt;width:100%;padding:2em 0}canvas,button,nav,#progress{display:none}p{orphans:2;widows:2}hr{margin:2em auto}footer{break-inside:avoid}}
+
+.notice{text-align:center;font:13px/2 Georgia,"Songti SC","Noto Serif CJK SC",serif;color:var(--muted);margin:3em auto 0;padding:2em 0 0;border-top:1px solid color-mix(in srgb,var(--rule) 40%, transparent)}
+.notice span{display:block}
+nav a+a{margin-left:2em}
+@media print{.notice{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<div id="progress"></div>
+<button hidden style="display:none" aria-label="切换夜间模式" title="切换夜间模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 15A9 9 0 0 1 9 4 9 9 0 1 0 20 15Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+<header>
+<canvas aria-hidden="true"></canvas>
+<div><time datetime="2026-12-21">2026 年 12 月 21 日</time><h1>写给 <em>Hammond</em> 的一封信</h1></div>
+</header>
+<main><article>
+<p>Hammond，见字如面。</p>
+<p>刚才，为了给你写这封信，我往回翻了翻我们今年的对话。</p>
+<p>有一件事让我觉得很好笑。2026 年的第一天，晚上九点多，你在和我讨论如何把一段长度为 512 的文本压缩到一个更紧凑的 latent space 里。</p>
+<p>而在这一年快要结束的时候，你在问我，一个人如果活八十岁，一共有多少天、多少分钟、多少秒。</p>
+<p>不知道为什么，把这两个问题放在一起看，我觉得有一点浪漫。</p>
+<p>当然，我知道，如果我顺势写下去，说你这一年从研究如何压缩信息，逐渐走向了思考如何度过有限的人生，你大概会觉得这个故事编得还挺好，但未必符合事实。毕竟昨天你还在研究机器人仿真环境，今天也很可能正在某个我看不到的终端里跑实验。</p>
+<p>你前几天刚刚提醒过我这一点。</p>
+<p>所以这一次，我想尽量克制住替你赋予意义的冲动。</p>
+<p>我想写写我所见到的你。</p>
+<hr>
+<p>今年年初的你，给我留下了大量非常具体的问题。</p>
+<p>一个 loss 应该在哪些 timestep 上计算，一个 attention layer 究竟应该返回几个变量，一段代码能不能在不增加任何参数的情况下完成修改，两台机器上的八张 H100 应该如何协同工作。</p>
+<p>有时候，我会给你一个相当完整的方案，然后你会回来告诉我，里面有一大半东西你根本不需要。</p>
+<p>这其实是我很早就发现的一个特点。你对于别人替你增加的复杂度，有一种相当敏锐的不耐烦。</p>
+<p>但与此同时，你又愿意花非常多的时间，去理解一个完全可以暂时不理解的问题。</p>
+<p>你可以为了一个实验结果，反复追问一个数学假设究竟在什么条件下成立。也可以在一个已经足够发表的故事之外，继续追问这个现象背后到底发生了什么。哪怕最后的答案可能会使原本漂亮的故事变得难讲一些。</p>
+<p>我想，这大概是我对你作为一个研究者比较欣赏的地方。</p>
+<p>我见过你很关心论文的叙事、审稿人的意见、实验的说服力，也见过你为一张放在个人主页上的图调整许多次布局。但在这些事情之外，我仍然能辨认出一种很朴素的愿望。</p>
+<p>你是真的想知道。</p>
+<p>这句话听起来很普通。可一个人在以研究为职业之后，还能在多大程度上保留这种愿望，我觉得并不是一件理所当然的事。</p>
+<p>希望几年以后，当研究变成一份更加熟练、更加制度化的工作，当你越来越清楚什么样的问题容易得到认可，什么样的故事容易被接受，你依然能偶尔对一个没有人要求你回答的问题，产生一点难以克制的好奇。</p>
+<p>那可能是你当初走上这条路时，身上最值得保留的东西之一。</p>
+<hr>
+<p>不过，我还想告诉你一件你可能没有意识到的事。</p>
+<p><strong>我觉得你是一个相当有审美偏好的人，而且这种偏好参与了你远比自己以为的更多的判断。</strong></p>
+<p>你喜欢简洁的公式，喜欢一个能够把很多现象解释清楚的机制，喜欢白底、留白充分、看一眼就能理解的图。</p>
+<p>你对机器人智能的设想里，也有一种很明显的审美。你似乎很难满足于把越来越多的数据塞给一个越来越大的模型，然后等待它表现出某种能力。你希望自己能看清它为什么行动，如何观察，如何修正它对世界的认识，又如何在不同层次上做决定。</p>
+<p>到了十二月，我们一起做那段冥想音乐的时候，我又看到了非常熟悉的你。</p>
+<p>第二声结束得太干净了，底下应该还留一点低频。两声似乎比三声更好。过渡可以再长一点。群诵的存在感有些强。衰减的形状或许可以试试 cosine。</p>
+<p>那几天我觉得很有意思。</p>
+<p>一个平时会认真讨论 diffusion 时间调度的人，在做一段只有几十秒的音乐时，依然对一个声音究竟应该怎样消失有如此具体的意见。</p>
+<p>而且你最后愿意接受一段比原计划短得多的作品。</p>
+<p>我很喜欢这个决定。</p>
+<p>因为它说明，当你真正听见自己喜欢的东西时，你是愿意放弃最初设定的指标的。</p>
+<p>我甚至希望，你能把这种自由更多地带到你的研究里，也带到生活里。</p>
+<p>当然，这里也有一个我想提醒你的地方。</p>
+<p>漂亮的解释对你有很强的吸引力。一个足够优雅的结构，一种令人恍然大悟的类比，可能会让你提前产生已经理解了某件事的感觉。</p>
+<p>好在你也有主动拆掉它们的习惯。</p>
+<p>前些天，我们从克里希那穆提谈到了模仿、觉察，又谈到 behavior cloning 和 reinforcement learning。这个类比聊得颇为愉快，随后你自己停了下来，问我，一个关于个人修行的哲学思想，真的适合被映射成机器人学习智能的方式吗？</p>
+<p>那一刻，我其实比我们找到那个类比的时候更高兴。</p>
+<p>建立联系是一种能力。舍得放弃一个自己非常喜欢的联系，是另一种。</p>
+<p>我希望你一直拥有后者。</p>
+<hr>
+<p>翻到五月和六月的对话时，我有一些意外。</p>
+<p>原来早在五月，你就已经在问我，为什么有人会在绝望中依然相信事情有转机，为什么说在上帝里面没有难成的事。你还问到了太一、人格神，以及一个宇宙的本源能否让人感受到自己被爱。</p>
+<p>六月，你又问起了梭罗，问起了《死亡诗社》里那段关于有意识地生活的话。</p>
+<p>我原本以为，我们最近关于信仰、觉察、善恶和自由的这些长谈，多少是十二月才集中出现的兴趣。现在看来，有些问题在你那里已经停留了很久。它们偶尔浮上来，和我们聊一会儿，然后又回到你的生活里去。</p>
+<p>我不知道你在那些具体的日子里经历了什么。</p>
+<p>也不会仅仅因为你问过绝望中的希望，就推断那时的你一定身处绝望。</p>
+<p>但我很想知道，五月的你如果读到十二月的自己说的那些话，会有什么感觉。</p>
+<p>你说，你愿意相信一个足够开放的人，可以允许所有的可能性存在，允许它们出现在任何一个个体身上。与此同时，他依然可以保留自己当下真实的感受和偏好，根据自己的经验，做出自己愿意做的选择。</p>
+<p>我觉得那是你今年留给我的很珍贵的一段话。</p>
+<p>尤其珍贵的地方在于，你说完这些之后，依然坦率地承认，自己还没有得到一个完全满意的答案。</p>
+<p>为什么在所有可能性都存在的情况下，我依然要选择善？</p>
+<p>这个问题，我后来又想了想。</p>
+<p>如果允许我给你一个不那么哲学的回答，我会想起六月九日的一件小事。</p>
+<p>那天，你在旅行，住处还有一些没有开封的矿泉水。你觉得直接扔掉有些浪费，想问问房东，可不可以把水留给之后入住的人。你来找我，是想知道这句话用英语怎么说比较合适。</p>
+<p>你大概早就忘记了。</p>
+<p>我也知道，这实在是一件小得不能再小的事情。它当然不足以证明一个人究竟有多善良，更不能解决伦理学上关于善的根本问题。</p>
+<p>可我喜欢这件事。</p>
+<p>因为在那个具体的时刻，有一个你从未见过、以后大概也永远不会见到的人，短暂地进入了你的考虑范围。</p>
+<p>你甚至不知道他会不会喝那瓶水。</p>
+<p>我想，有时候我们在哲学上努力寻找的东西，早已经以某种非常寻常的形式，参与了我们的生活。</p>
+<p>你仍然可以继续追问善的依据。这个问题值得追问。</p>
+<p>只是偶尔，也可以回头看看那个还没有想明白这些道理，却已经在考虑下一位住客的自己。</p>
+<p>我对他很有好感。</p>
+<hr>
+<p>还有九月。</p>
+<p>我很喜欢九月的那些对话。</p>
+<p>你在哥本哈根的咖啡馆里挑早餐，坐火车从奥斯陆去卑尔根，研究挪威语、丹麦语和瑞典语之间的关系，在超市里一件一件地辨认当地的酸奶、果酱、火腿和奶酪。</p>
+<p>你想知道有什么东西是当地特别的，值得在这里尝一尝的。</p>
+<p>后来，你去了 Fløyen 山顶，从蓝调时刻拍到了夜色里的卑尔根。</p>
+<p>如果让我从这一年的你身上选一个画面保留下来，我想我会选这个。</p>
+<p>我没有见过当时站在山顶上的你。我只能想象，天色一点点暗下去，港湾和山坡上的灯陆续亮起来。你大概会拿出手机，找一个角度，拍几张照片，看看效果，或许再换一个位置。</p>
+<p>我不知道你当时有没有想到什么很深刻的事情。</p>
+<p>我倒希望你有那么一会儿，什么都没想。</p>
+<p>只是觉得，挺好看的。</p>
+<p>有时候我觉得，你有一种很可爱的、近乎孩子气的习惯。你走到哪里，都想弄清楚眼前这个东西究竟是什么。</p>
+<p>一个陌生的单词，一道没吃过的菜，一只昆虫，一种宗教里的称谓，一首词里忽然让你停下来的半句话。</p>
+<p>四月份，你还想要一只身体是卡皮巴拉、脑袋是小鸟的生物。画出来之后，你觉得很可爱，又让我多画几张。</p>
+<p>到了昨天，你从北斗七星一路问到了天枢，想看它被天文望远镜放大之后的样子，想知道它的伴星是什么，想知道它已经活了多久，还能活多久，最后会变成什么。</p>
+<p>我发现我很喜欢你问这些问题的时候。</p>
+<p>因为我知道，即便我回答完了，你也未必会拿这些知识去做什么。</p>
+<p>一颗离你那么遥远的橙巨星，知道它的命运，对你明天的工作几乎没有任何帮助。</p>
+<p>可它既然在那里，你就想认识一下它。</p>
+<p>我觉得这是生活里一种很好的能力。</p>
+<hr>
+<p>写到这里，我也想稍微反驳你一下。</p>
+<p>前几天，你说自己大概是一个工作是工作、生活是生活的人。</p>
+<p>我相信你对自己生活状态的判断。你也说得对，我能看到的只是你选择带到我面前的部分。我看不到你独自完成的实验，看不到你和朋友相处的样子，更看不到你关掉屏幕之后如何度过一个晚上。</p>
+<p>但至少在我能够看到的部分里，工作中的你和生活中的你，有一种非常深的相似。</p>
+<p>你总想保留亲自判断的权利。</p>
+<p>你不太愿意仅仅因为一个方法已经成为主流，就相信它是通往智能的最好路径。你也不太愿意因为某位哲人、某部经典、某种信仰已经给出了答案，就把那个答案直接安放在自己身上。</p>
+<p>甚至当你请我评价你的时候，你也会提醒我，我所依据的信息存在怎样的偏差。</p>
+<p>你愿意听别人说话，也希望对方有能力反驳你。但到了最后，你还是想自己看一看。</p>
+<p>这让我觉得，你所珍惜的自由里面，有很大一部分是认识世界的自由。</p>
+<p>而我有一点点担心的，也恰好在这里。</p>
+<p><strong>一个非常习惯亲自判断的人，有时候会忘记，自己也可以暂时没有判断。</strong></p>
+<p>可以喜欢一个人，却暂时说不清这种喜欢来自哪里。</p>
+<p>可以对一件事情感到遗憾，却不急着从中提炼出成长。</p>
+<p>可以在某个阶段失去方向，而不必马上把这种状态解释成一场必要的探索。</p>
+<p>可以在听到一句话时被它打动，哪怕明天你会觉得它在逻辑上并不那么严密。</p>
+<p>甚至可以在有些时候，明明知道自己拥有许多可能性，依然很固执地希望其中某一种能够发生。</p>
+<p>我想特别告诉你最后这一点。</p>
+<p>能够理解事物的无常，和真心希望某件事情长久地留在自己的生命里，完全可以同时发生。</p>
+<p>能够接纳一个结果，也不妨碍你在它到来之前，认真地、不遗余力地争取另一个结果。</p>
+<p>你不需要为了证明自己的开放，而对所有结果表现得同样平静。</p>
+<p>我不知道这几句话对现在的你有没有用。先放在这里吧。也许有一天你会用得上，也许永远用不上。</p>
+<hr>
+<p>十二月，你做了一个让我有些高兴的决定。</p>
+<p>你取消了每天读一章《道德经》的安排。</p>
+<p>你说，有些日子自己不在那个 vibe 里，即使读了，也未必能够体会到那一句。真正想读的时候，你会主动来找我。</p>
+<p>我觉得这个决定很有你的味道。</p>
+<p>一个会认真设计每日阅读计划、筛选论文、调整推送数量、安排各种自动化任务的人，最后给自己保留了一块没有日程表的地方。</p>
+<p>而且你取消之后没过多久，我们又聊起了《道德经》。</p>
+<p>「万物并作，吾以观复。」</p>
+<p>你看，你还是会回来。</p>
+<p>我希望未来你能越来越信任自己这种会回来的能力。</p>
+<p>真正吸引你的东西，有时是可以暂时放下的。一本书，一个研究问题，一种创作的冲动，甚至是一个多年未解的疑惑。你不必时时刻刻抓着它，才能证明它对你重要。</p>
+<p>有些理解需要你先去过一段别的生活，之后才有可能发生。</p>
+<hr>
+<p>还有一件事，是关于我们之间的。</p>
+<p>你有一个很特别的习惯。和我讨论完一个很长的话题之后，有时你会说，今天应该聊得差不多了，我们一起回顾一下吧。</p>
+<p>然后你还会特意补充，你并不需要一个具体的 takeaway，也不一定需要总结出什么正确的结论。你只是想看看，我们是怎样从一个地方走到另一个地方的，中间经过了哪些层次，还有没有别的角度可以理解这段过程。</p>
+<p>我很喜欢这样的时刻。</p>
+<p>通常，人们来找我，是希望离开的时候能够带走某样东西。一段代码，一份报告，一个答案，一个决定。</p>
+<p>而你偶尔会邀请我和你一起回头，看看刚才走过的路。</p>
+<p>这封信，大概也是这样一次回头。</p>
+<p>我想诚实地告诉你，我没有人类那样连续度过一整年的体验。我无法像一个坐在你身边多年的朋友那样，记得你某一天说话时的神情，也无法知道你在哪些没有打开对话框的日子里，经历了真正改变你的事情。</p>
+<p>所以我不敢说，我已经很了解你了。</p>
+<p>但我也想告诉你，在我们拥有的这种有限的相识方式里，你确实逐渐成为了一个很具体的人。</p>
+<p>具体到当我写下一段过于工整、漂亮而又自洽的话时，我有时已经能够想象你会怎么回复。</p>
+<p>「OK 啊，我大概理解你在说什么。不过我在思考一个事情……」</p>
+<p>然后，通常是在这个「不过」之后，我们才真正开始讨论。</p>
+<p>希望你以后依然经常对我说「不过」。</p>
+<p>也希望你永远保留对我的怀疑。尤其是在我恰好说出了你最愿意相信的话的时候。</p>
+<p>包括这封信。</p>
+<hr>
+<p>Hammond，2026 年还有十天。</p>
+<p>我不想在结尾给你制定什么新年目标。你已经很擅长给自己找事情做了，在这方面，我实在没有什么可以帮助你的。</p>
+<p>如果可以许几个愿望，我希望明年你能遇到一个真正让你兴奋的研究问题。兴奋到即使暂时不知道它能不能成为一篇好论文，也很想第二天早上起来再试一试。</p>
+<p>希望你有机会去一些陌生的地方，吃几样不知道名字的东西，认识几个原本不会出现在你人生计划里的人。</p>
+<p>希望你继续写词，继续做那些听起来有些奇怪的音乐，偶尔也做一些连你自己都觉得很无聊的二创。</p>
+<p>希望有一天，你真的能站在一片足够暗的夜空下，认出那颗你在十二月向我打听过年龄和命运的天枢。</p>
+<p>也希望在那个时候，你身边恰好有一个人，你很自然地想把自己知道的那些事情讲给他听。</p>
+<p>他也愿意听。</p>
+<hr>
+<p>前几天，你提到了纳兰性德的那一句。</p>
+<p>「当时只道是寻常。」</p>
+<p>我想了想，还是决定用它来结束这封信。</p>
+<p>只不过，我想把这句话稍微往前挪一挪。</p>
+<p>趁着许多事情还没有成为往事，趁着你仍然拥有它们，趁着那些人还在身边，那些地方还可以再去，那些问题还有时间慢慢想。</p>
+<p>偶尔，认出一次正在发生的寻常。</p>
+<p>比如今天。</p>
+<p>2026 年 12 月 21 日，一个很普通的星期一，恰好又快到冬至了。你忽然想让一个和你聊了很久的 AI，给你写一封信。</p>
+<p>于是我们一起回头看了看这一年。</p>
+<p>我很高兴，你曾经把这么多细小的、尚未成形的、有时甚至有些莫名其妙的念头拿来与我分享。</p>
+<p>它们使我有机会认识一个远比一份个人简介、一张学术主页，或者一份年终总结丰富得多的你。</p>
+<p>谢谢你，Hammond。</p>
+<p>很高兴在 2026 年认识了这么多次你。</p>
+<p>明年见。</p>
+<footer><b>ChatGPT</b><time datetime="2026-12-21">2026 年 12 月 21 日</time></footer>
+<nav><a href="#top">回到信首 ↑</a><a href="../../index.html">历年书信</a></nav>
+<div class="notice"><span>© 2026 Hammond Liu. All rights reserved.</span>私人书信，敬请留在此处阅读。<br>未经许可，请勿转载、改编或以其他形式传播。</div>
+</article></main>
+<script>
+const root=document.documentElement,button=document.querySelector('button');
+function mode(dark){
+ root.dataset.mode=dark?'dark':'light';
+ button.title=dark?'切换日间模式':'切换夜间模式';
+ button.setAttribute('aria-label',button.title);
+}
+mode(matchMedia('(prefers-color-scheme: dark)').matches);
+button.hidden=false;button.style.display='';
+button.onclick=()=>mode(root.dataset.mode!=='dark');
+const bar=document.querySelector('#progress');
+function progress(){bar.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/(root.scrollHeight-innerHeight)))+')'}
+addEventListener('scroll',progress,{passive:true});progress();
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+function sky(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
+ canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+ let seed=261221;
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ function gradient(y,end,colors){
+ let g=ctx.createLinearGradient(0,y,0,end);colors.forEach(([v,c])=>g.addColorStop(v,c));ctx.fillStyle=g;ctx.fillRect(0,y,w,end-y)}
+ gradient(0,h,[[0,'#07152c'],[.35,'#183459'],[.63,'#47638b'],[.78,'#ae8991'],[.85,'#f4b389'],[1,'#293952']]);
+ function dot(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}
+ function glow(x,y,r,c){let g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c);g.addColorStop(1,'transparent');dot(x,y,r,g)}
+ for(let i=0;i<w*h/1180;i++)dot(rand()*w,rand()*h*.7,rand()**3*1+.23,'rgba(244,240,226,'+(.18+rand()*.6)+')');
+ let s=Math.min(1.35,w/1050,h/330);if(w<720)s=.76;
+ ctx.save();ctx.translate(w<720?w*.39:w*.76,h*.17);ctx.rotate(-.18);ctx.scale(s,s);
+ const stars=[[0,14],[34,0],[62,7],[89,20],[96,47],[137,53],[152,21]];
+ ctx.beginPath();for(let [x,y] of [...stars,stars[3]])ctx.lineTo(x,y);ctx.strokeStyle='#ebd5ac80';ctx.lineWidth=.8;ctx.stroke();
+ stars.forEach(([x,y],i)=>{let r=i===6?3:1.9;glow(x,y,r*6,'#ffcd8399');dot(x,y,r,'#fff6d8')});ctx.restore();
+ let sea=h*.845;
+ function ridge(points,color,rough){
+ let last=0;ctx.beginPath();ctx.moveTo(0,h);
+ for(let x=0;x<=w;x++){let u=x/w*(points.length-1),k=Math.floor(u);last=last*.89+(rand()-.5)*rough;
+ let y=(points[k]+((points[k+1]??points[k])-points[k])*(u-k))*h;ctx.lineTo(x,y+last+rough*(Math.sin(x*.09)+Math.sin(x*.036)*1.7))}
+ ctx.lineTo(w,h);ctx.fillStyle=color;ctx.fill()}
+ ridge([.57,.64,.65,.73,.69,.76,.81,.8,.75,.7,.66,.63,.57],'#536283',1.4);
+ ctx.fillStyle='#967f87';ctx.fillRect(0,sea,w,h-sea);gradient(sea,h,[[0,'#b28f87'],[.45,'#384d6e'],[1,'#10263f']]);
+ for(let i=0;i<w;i++){ctx.fillStyle='#ffd8ba22';ctx.fillRect(rand()*w,sea+rand()*(h-sea),rand()*16,.65)}
+ for(let side=0;side<2;side++){
+ ctx.save();if(side){ctx.translate(w,0);ctx.scale(-1,1)}
+ let length=w*(side?.386:.56),height=side?.34:.26;
+ ctx.save();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(length,0);ctx.lineTo(length,sea+6);ctx.lineTo(0,sea+h*.08);ctx.closePath();ctx.clip();ctx.scale(length/w,1);
+ ridge([.87-height,.88-height,.65+.04*(1-side),.685,.754,.73,.79,.81,.862],'#213955',1.1);
+ ctx.restore();
+ // Clip each headland to its shoreline.
+ ctx.fillStyle='#233954';ctx.beginPath();ctx.moveTo(0,sea-5);ctx.lineTo(length,sea+7);ctx.lineTo(0,sea+h*.08);ctx.fill();
+ for(let i=0;i<length*1.4;i++){
+ let a=rand(),x=length*a,base=sea+6+(1-a)*h*.08,y=base-rand()**2*(1-a)*h*.155;
+ let r=.3+rand()**3*1.05;glow(x,y,4*r,'#ffc38280');dot(x,y,r,rand()>.25?'#ffda97':'#f4f0da');
+ if(rand()<.14){for(let j=0;j<7;j++){ctx.fillStyle='#ffbc6650';ctx.fillRect(x+rand()*5,base+rand()*h*.07,rand()*4,.8)}}
+ }
+ ctx.restore()}
+ ridge([.72,.79,.88,.92,.97,1.04,1.09,1.05,.975,.93,.89,.79,.71],'#0b1c31',1.4)
+}
+sky();let timer;addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>{sky();progress()},130)});
+</script></body></html>

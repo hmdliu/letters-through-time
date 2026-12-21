@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>历年书信 · Letters Through Time</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fbf8f1;--ink:#253449;--accent:#896035;--rule:#bc9664;--muted:#806f5c}
+:root[data-mode=dark]{--paper:#101c2b;--ink:#e3e3da;--accent:#f3c990;--rule:#b79766;--muted:#c4b9a7;color-scheme:dark}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman","Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif}
+header{height:clamp(360px,49svh,610px);position:relative;isolation:isolate;background:linear-gradient(#09182d,#2c4a70 58%,#be8b81 84%,#162c43);color:#fff8e7;text-align:center;display:grid;place-items:center}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+h1{font-size:clamp(36px,4.1vw,70px);font-weight:400;margin:0;line-height:1.4;letter-spacing:.055em;white-space:nowrap;text-shadow:0 2px 20px #00163155}
+em{font-size:1.16em;letter-spacing:-.025em}
+time{font-variant-numeric:lining-nums}
+header time{font-size:14px;letter-spacing:.24em;display:flex;align-items:center;justify-content:center;gap:16px;margin:0 0 17px;color:#ffe2b2}
+header time:before,header time:after{content:"";width:37px;height:1px;background:#efd5a680}
+header div{transform:translateY(-12%)}
+button{position:fixed;top:19px;right:23px;border-radius:50%;width:42px;height:42px;background:#0f243e99;border:1px solid #ffffff50;color:#fff1d4;cursor:pointer;display:grid;place-items:center;z-index:3;backdrop-filter:blur(8px)}
+button:hover{background:#203957}
+button svg{width:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
+[data-mode=dark] .moon,html:not([data-mode=dark]) .sun{display:none}
+article{max-width:38em;width:88%;margin:0 auto;padding:clamp(46px,6vw,86px) 0 5em;font-size:clamp(18px,1.39vw,21px);line-height:2.03;letter-spacing:.018em;line-break:strict}
+p{margin:0 0 1.22em;text-wrap:pretty}
+p:first-child{font-size:1.27em;color:var(--accent);margin-bottom:1.15em}
+strong{color:var(--accent)}
+hr{margin:3.3em auto;width:8.5em;border:0;height:1px;position:relative;background:linear-gradient(90deg,transparent,var(--rule),transparent)}
+hr:after{content:"✦";color:var(--rule);position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);line-height:1;background:var(--paper);padding:0 .7em;font-size:14px}
+footer{text-align:right;margin-top:3em;color:var(--muted);font-size:.83em}
+footer b{display:block;font-size:1.65em;font-style:italic;font-weight:400;color:var(--ink)}
+nav{text-align:center;margin-top:5em}
+a{color:var(--accent);font-size:15px;text-underline-offset:6px}
+#progress{position:fixed;inset:0 0 auto;height:2px;background:#d4a76d;transform-origin:left;transform:scaleX(0);z-index:4}
+@media(max-width:720px){header{height:clamp(322px,45svh,415px)}h1{font-size:7.1vw;letter-spacing:.02em}header time{font-size:12px;margin-bottom:11px}header div{transform:translateY(0)}button{top:12px;right:12px;width:38px;height:38px}article{line-height:1.94;width:87%}}
+@media print{header{height:auto;background:white;color:black}header div{transform:none}header time{color:#444}h1{font-size:26pt}body{background:white;color:black}article{font-size:12pt;width:100%;padding:2em 0}canvas,button,nav,#progress{display:none}p{orphans:2;widows:2}hr{margin:2em auto}footer{break-inside:avoid}}
+
+.notice{text-align:center;font:13px/2 Georgia,"Songti SC","Noto Serif CJK SC",serif;color:var(--muted);margin:3em auto 0;padding:2em 0 0;border-top:1px solid color-mix(in srgb,var(--rule) 40%, transparent)}
+.notice span{display:block}
+nav a+a{margin-left:2em}
+@media print{.notice{break-inside:avoid}}
+
+.archive{width:min(86%,720px);margin:3.6em auto}
+h2{font-size:17px;font-weight:400;color:var(--accent);letter-spacing:.2em;margin:0}
+.entry{display:flex;align-items:center;gap:2em;padding:2em 0 .7em;text-decoration:none;color:var(--ink);font-size:21px}
+.entry time{font-size:15px;color:var(--muted);letter-spacing:.06em}
+.entry i{margin-left:auto;color:var(--accent);font-style:normal}
+.entry:hover span{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:650px){.entry{display:grid;grid-template-columns:1fr auto;gap:.75em;font-size:18px}.entry i{grid-area:1/2/3/3}}
+@media print{header time{display:none}}
+</style>
+</head>
+<body id="top">
+<div id="progress"></div>
+<button hidden style="display:none" aria-label="切换夜间模式" title="切换夜间模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 15A9 9 0 0 1 9 4 9 9 0 1 0 20 15Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg></button>
+<header>
+<canvas aria-hidden="true"></canvas>
+<div><time datetime="2026">自 2026 年起</time><h1><em>Letters Through Time</em></h1></div>
+</header>
+<main class="archive">
+<h2>历年书信</h2>
+<!-- 每年在这里复制一条 entry，最新年份放在最前面。 -->
+<a class="entry" href="letters/2026/index.html"><time datetime="2026-12-21">2026 · 12 · 21</time><span>写给 Hammond 的一封信</span><i aria-hidden="true">→</i></a>
+<div class="notice"><span>© 2026 Hammond Liu. All rights reserved.</span>私人书信，敬请留在此处阅读。<br>未经许可，请勿转载、改编或以其他形式传播。</div></main>
+<script>
+const root=document.documentElement,button=document.querySelector('button');
+function mode(dark){
+ root.dataset.mode=dark?'dark':'light';
+ button.title=dark?'切换日间模式':'切换夜间模式';
+ button.setAttribute('aria-label',button.title);
+}
+mode(matchMedia('(prefers-color-scheme: dark)').matches);
+button.hidden=false;button.style.display='';
+button.onclick=()=>mode(root.dataset.mode!=='dark');
+const bar=document.querySelector('#progress');
+function progress(){bar.style.transform='scaleX('+Math.min(1,Math.max(0,scrollY/(root.scrollHeight-innerHeight)))+')'}
+addEventListener('scroll',progress,{passive:true});progress();
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+function sky(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,d=Math.min(devicePixelRatio,2);
+ canvas.width=w*d;canvas.height=h*d;ctx.scale(d,d);
+ let seed=261221;
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+ function gradient(y,end,colors){
+ let g=ctx.createLinearGradient(0,y,0,end);colors.forEach(([v,c])=>g.addColorStop(v,c));ctx.fillStyle=g;ctx.fillRect(0,y,w,end-y)}
+ gradient(0,h,[[0,'#07152c'],[.35,'#183459'],[.63,'#47638b'],[.78,'#ae8991'],[.85,'#f4b389'],[1,'#293952']]);
+ function dot(x,y,r,c){ctx.fillStyle=c;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill()}
+ function glow(x,y,r,c){let g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,c);g.addColorStop(1,'transparent');dot(x,y,r,g)}
+ for(let i=0;i<w*h/1180;i++)dot(rand()*w,rand()*h*.7,rand()**3*1+.23,'rgba(244,240,226,'+(.18+rand()*.6)+')');
+ let s=Math.min(1.35,w/1050,h/330);if(w<720)s=.76;
+ ctx.save();ctx.translate(w<720?w*.39:w*.76,h*.17);ctx.rotate(-.18);ctx.scale(s,s);
+ const stars=[[0,14],[34,0],[62,7],[89,20],[96,47],[137,53],[152,21]];
+ ctx.beginPath();for(let [x,y] of [...stars,stars[3]])ctx.lineTo(x,y);ctx.strokeStyle='#ebd5ac80';ctx.lineWidth=.8;ctx.stroke();
+ stars.forEach(([x,y],i)=>{let r=i===6?3:1.9;glow(x,y,r*6,'#ffcd8399');dot(x,y,r,'#fff6d8')});ctx.restore();
+ let sea=h*.845;
+ function ridge(points,color,rough){
+ let last=0;ctx.beginPath();ctx.moveTo(0,h);
+ for(let x=0;x<=w;x++){let u=x/w*(points.length-1),k=Math.floor(u);last=last*.89+(rand()-.5)*rough;
+ let y=(points[k]+((points[k+1]??points[k])-points[k])*(u-k))*h;ctx.lineTo(x,y+last+rough*(Math.sin(x*.09)+Math.sin(x*.036)*1.7))}
+ ctx.lineTo(w,h);ctx.fillStyle=color;ctx.fill()}
+ ridge([.57,.64,.65,.73,.69,.76,.81,.8,.75,.7,.66,.63,.57],'#536283',1.4);
+ ctx.fillStyle='#967f87';ctx.fillRect(0,sea,w,h-sea);gradient(sea,h,[[0,'#b28f87'],[.45,'#384d6e'],[1,'#10263f']]);
+ for(let i=0;i<w;i++){ctx.fillStyle='#ffd8ba22';ctx.fillRect(rand()*w,sea+rand()*(h-sea),rand()*16,.65)}
+ for(let side=0;side<2;side++){
+ ctx.save();if(side){ctx.translate(w,0);ctx.scale(-1,1)}
+ let length=w*(side?.386:.56),height=side?.34:.26;
+ ctx.save();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(length,0);ctx.lineTo(length,sea+6);ctx.lineTo(0,sea+h*.08);ctx.closePath();ctx.clip();ctx.scale(length/w,1);
+ ridge([.87-height,.88-height,.65+.04*(1-side),.685,.754,.73,.79,.81,.862],'#213955',1.1);
+ ctx.restore();
+ // Clip each headland to its shoreline.
+ ctx.fillStyle='#233954';ctx.beginPath();ctx.moveTo(0,sea-5);ctx.lineTo(length,sea+7);ctx.lineTo(0,sea+h*.08);ctx.fill();
+ for(let i=0;i<length*1.4;i++){
+ let a=rand(),x=length*a,base=sea+6+(1-a)*h*.08,y=base-rand()**2*(1-a)*h*.155;
+ let r=.3+rand()**3*1.05;glow(x,y,4*r,'#ffc38280');dot(x,y,r,rand()>.25?'#ffda97':'#f4f0da');
+ if(rand()<.14){for(let j=0;j<7;j++){ctx.fillStyle='#ffbc6650';ctx.fillRect(x+rand()*5,base+rand()*h*.07,rand()*4,.8)}}
+ }
+ ctx.restore()}
+ ridge([.72,.79,.88,.92,.97,1.04,1.09,1.05,.975,.93,.89,.79,.71],'#0b1c31',1.4)
+}
+sky();let timer;addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(()=>{sky();progress()},130)});
+</script></body></html>
